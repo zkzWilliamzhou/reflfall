@@ -1,5 +1,7 @@
 # reflfall
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **reflfall - Advanced developer tool.**
 
 ## Description
@@ -15,9 +17,9 @@ reflfall is a professional developer tool providing advanced functionality.
 ## Installation
 
 ```bash
-pip install reflfall
+pip install "git+https://github.com/zkzWilliamzhou/reflfall.git"
 # or
-npm install reflfall
+npm installNone github:zkzWilliamzhou/reflfall
 ```
 
 ## Usage
